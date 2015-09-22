@@ -4,7 +4,6 @@ Before the session, you should:
 [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 
 2. Download and install the Adafruit CC3000 Library using the instructions here. **Rename the .zip file and the folder inside the .zip file to Arduino_CC3000 or the import will fail.**
- 
 [https://learn.adafruit.com/adafruit-cc3000-wifi/cc3000-library-software](https://learn.adafruit.com/adafruit-cc3000-wifi/cc3000-library-software)
 
 
