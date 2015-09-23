@@ -13,3 +13,5 @@ Before you come to the session, please see if you can get to the following:
 [https://learn.adafruit.com/adafruit-cc3000-wifi/cc3000-library-software](https://learn.adafruit.com/adafruit-cc3000-wifi/cc3000-library-software)
 
 3. *Optional, if you want to get your own server running* Download and install the [**ona15-arduino-server** repo on GitHub](https://github.com/anthonyjpesce/ona15-arduino-server)
+
+Next up: [The Equipment &raquo;](https://github.com/anthonyjpesce/ona15-arduino-server/wiki/The-Equipment)
