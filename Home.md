@@ -2,7 +2,7 @@ Welcome to our ONA15 session on Arduinos and algorithms! We're here to show you 
 
 The idea is simple: we've built about five audio sensors that are going to sit in conference rooms throughout ONA15, and monitor the sound level in the rooms they're in. You can check out the results on our server here: [52.26.235.236](http://52.26.235.236/). When it gets loud in the room, our server will automatically tweet about it [@ona15bot](https://twitter.com/ona15bot).
 
-The sensors contain a few commodity components that you can purchase for well below $100, plus some code to program them. The server is also pretty straightforward, using open source software like [Django](https://www.djangoproject.com/) and the L.A. Times Data Desk [Django Project Template](https://github.com/datadesk/django-project-template) and [latimes-calculate](https://github.com/datadesk/latimes-calculate) package.
+The sensors contain a few commodity components that you can purchase for under $100, plus some code to program them. The server is also pretty straightforward, using open source software like [Django](https://www.djangoproject.com/) and the L.A. Times Data Desk [Django Project Template](https://github.com/datadesk/django-project-template) and [latimes-calculate](https://github.com/datadesk/latimes-calculate) package.
 
 Before you come to the session, please see if you can get to the following:
 
