@@ -4,7 +4,7 @@ The idea is simple: we've built about five audio sensors that are going to sit i
 
 The sensors contain a few commodity components that you can purchase for well below $100, plus some code to program them. The server is also pretty straightforward, using open source software like [Django](https://www.djangoproject.com/) and the L.A. Times Data Desk [Django Project Template](https://github.com/datadesk/django-project-template) and [latimes-calculate](https://github.com/datadesk/latimes-calculate) package.
 
-Before you come to session, please see if you can get to the following:
+Before you come to the session, please see if you can get to the following:
 
 1. Download and install the Arduino IDE Editor for your OS 
 [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
