@@ -14,4 +14,4 @@ Before you come to the session, please see if you can get to the following:
 
 3. *Optional, if you want to get your own server running* Download and install the [**ona15-arduino-server** repo on GitHub](https://github.com/anthonyjpesce/ona15-arduino-server)
 
-Next up: [The Equipment &raquo;](https://github.com/anthonyjpesce/ona15-arduino-server/wiki/The-Equipment)
+Next up: [The Equipment &raquo;](https://github.com/anthonyjpesce/ona15-arduino-server/wiki/1.-The-Equipment)
